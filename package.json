@@ -1,0 +1,15 @@
+{
+  "name": "cron-job-app-pm2",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Node.js app with cron jobs controlled via API and PM2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^2.6.7"
+  }
+}
